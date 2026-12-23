@@ -2,7 +2,7 @@
 
 ## [KoForever 다운로드하기](https://github.com/YCK-Matthew/KoForever/releases/latest)
 
-<a href="https://github.com/YCK-Matthew/KoForever/releases/latest"><img src="img/download.png" width="760" alt="Assets 목록 맨 위의 KoForever zip 파일 하나만 받으면 됩니다"></a>
+<a href="https://github.com/YCK-Matthew/KoForever/releases/latest"><img src="img/download.png" width="760" alt="받아서 켜기까지 3단계: zip 파일 하나 받기, 압축 풀기, KoForever.exe 켜기"></a>
 
 와우 포에버(한국어 클라이언트)에서 영어로만 나오는 애드온 문구를 한국어로 바꿔 주는 **비공식 무료** 패치 프로그램입니다.
 아이템·기술·지역·NPC 이름은 게임에 실제로 쓰이는 공식 한국어 이름을 따르고, 공식 이름이 없는 것은 추측하지 않고 영어로 둡니다.
