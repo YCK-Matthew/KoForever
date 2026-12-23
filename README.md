@@ -1,41 +1,38 @@
 # KoForever
 
+## [KoForever 다운로드하기](https://github.com/YCK-Matthew/KoForever/releases/latest)
+
+<a href="https://github.com/YCK-Matthew/KoForever/releases/latest"><img src="img/download.png" width="760" alt="Assets 목록 맨 위의 KoForever zip 파일 하나만 받으면 됩니다"></a>
+
 와우 포에버(한국어 클라이언트)에서 영어로만 나오는 애드온 문구를 한국어로 바꿔 주는 **비공식 무료** 패치 프로그램입니다.
 아이템·기술·지역·NPC 이름은 게임에 실제로 쓰이는 공식 한국어 이름을 따르고, 공식 이름이 없는 것은 추측하지 않고 영어로 둡니다.
 
-## 한글로 바꾸는 애드온
+<img src="img/game.jpg" width="760" alt="한글 패치를 적용한 애드온 화면 네 가지">
 
-| 분류 | 애드온 | 바뀌는 곳 |
-|---|---|---|
-| 레벨업·퀘스트 | RestedXP 가이드 | 레벨업 동선 안내 문장과 설정 창 |
-| | Polestar | 원작 한국어에 빠진 가이드 단계 설명·목표 안내·평판 가이드 문장과 설정 창 문구 |
-| | Questie | 지도의 퀘스트·NPC·사물·아이템 이름, 메뉴와 안내 |
-| | Attune | 입장 퀘스트 이름과 목표, 시작 위치·보상 이름(공식 한국어) |
-| | Dialogue UI | 퀘스트 대화창의 빠진 칸(난이도 표시, 포에버 신규 퀘스트 안내)과 원작 한국어의 틀린 칸 |
-| 장비·던전 | GearQuest Forever | 장비 업그레이드 목록과 얻는 방법 설명 |
-| | ForeverDungeonJournal | 던전 퀘스트, 우두머리, 공략 메모 |
-| | AtlasLoot | 포에버 던전·우두머리 이름, 명예 계산기, 즐겨찾기 공유 안내 |
-| | OneForAll | 종합 창 전체(던전·전리품·전문기술·특성·사냥꾼 야수 등)와 퀘스트·NPC·아이템 이름(공식 한국어) |
-| | Naowh Forever | 원작 한국어에 빠진 화면 문구(경매장·퀘스트 목록 등)와 마을 지도 핀의 NPC 이름·직함(공식 한국어) |
-| | AllTheThings | 수집 도우미의 설정 창·목록 창 문구와 대화창 안내 |
-| 전투·이름표 | Details! | 본체 설정 창과 플러그인 7종 |
-| | Plater | 이름표 설정 창 |
-| | Decursive | 약화 효과 해제 도우미 설정 창 |
-| | RareScanner | 희귀 몹 알림 설정 창 |
-| | TellMeWhen | 아이콘 설정 창과 도움말 |
-| | Hekili Forever | 기술 추천 설정 창과 대화창 안내, 직업별 설정 |
-| 화면 전체 | EllesmereUI | 설정 창과 안내·경고 창 중 커뮤니티 한국어에 빠진 칸 |
-| 편의·채팅 | What's Training, TomTom, Baganator, Posty, Prat, MinimapButtonButton, SpeedyAutoLoot, Leatrix Plus·Maps, Auctionator, RangeDisplay | 설정 창, 안내, 원작 한국어에 빠진 칸 |
+## 게임 밖에서 쓰는 도구
 
-모두 32개 항목(애드온 29종)입니다. 내 와우에 설치된 애드온에만 적용됩니다. 게임 언어가 한국어일 때만 한글로 보입니다.
-번역은 애드온 코드를 기준으로 만듭니다. 게임에서 영어로 남은 곳을 보면 앱의 [게시판] → [번역 요청]이나 애드온 화면의 [번역 요청]으로 알려 주세요.
+| 캐릭터 조회 | BIS 비교 |
+|---|---|
+| <img src="img/char.png" width="380" alt="캐릭터 조회 화면"> | <img src="img/bis.png" width="380" alt="BIS 비교 화면"> |
+| **레이드 공략** | **레이드 준비** |
+| <img src="img/raid.png" width="380" alt="레이드 공략 화면"> | <img src="img/prep.png" width="380" alt="레이드 준비 화면"> |
+
+## 한글로 바꾸는 애드온 (80종)
+
+- **레벨업·퀘스트** (11종): RestedXP 가이드, Polestar, Questie, Attune, Dialogue UI, OpenMap, Talents Forever, Shortest Path Forever, Forever Quest Tint, Follow The Arrow, ForeverBuffRadar
+- **장비·던전** (15종): GearQuest Forever, ForeverDungeonJournal, AtlasLoot, AtlasLoot Continued, OneForAll, Naowh Forever, AllTheThings, TrueshotLodge, Pawn, FojjiCore, Disenchantry, Forever Dungeon Routes, GearScore (Forever), Examiner Enhanced, WowSimsExporter
+- **전투·이름표** (27종): Details!(플러그인 7종 포함), Plater, HealKit, Decursive, RareScanner, TellMeWhen, Hekili Forever, Glowing Bars, GTFO, Platynator, ThreatClassic2, Method Raid Tools, Forever Combat Text, HealBot, ForeverAuras, BetterBlizzFrames, MiniAuras, Utility Helper: Forever, SpellActivationOverlay, Spy Forever, Good Range, Bigger Debuffs Forever, Danders Frames, Cooldown Manager Centered, Quartz, SimplePoisons, ShamanPower
+- **화면·편의·채팅** (27종): EllesmereUI, What's Training, TomTom, Baganator, Posty, Prat, MinimapButtonButton, SpeedyAutoLoot, Leatrix Plus, Leatrix Maps, Auctionator, RangeDisplay, AltStable, TradeSkillMaster, SkillUp Forever, LayerSwap, BlizzMove, OPie, Forever Loot Sparkles, ForeverCore, GatherForever, ForeverLootRollMover, HidingBar, Favorite Contacts, Minimap Alert - Forever, ChatCopyPaste, SexyMap
+
+내 와우에 설치된 애드온에만 적용됩니다. 게임 언어가 한국어일 때만 한글로 보입니다.
+번역은 애드온 코드를 기준으로 만듭니다. 게임에서 영어로 남은 곳을 보면 앱의 [게시판]으로 알려 주세요.
 
 ## 처음 받기
 
 1. 오른쪽 [Releases](../../releases/latest)에서 가장 최근 `KoForever_v버전.zip`을 내려받습니다.
 2. 압축을 풀고 `KoForever.exe`를 **문서 폴더나 바탕화면처럼 내 폴더**에 둡니다.
    `Program Files`처럼 쓰기 권한이 없는 폴더에 두면 앱이 스스로 업데이트하지 못합니다.
-3. `KoForever.exe`를 실행합니다. 처음 켜면 로그인 창이 나옵니다. [가입]에서 아이디(영문·숫자 4~20자)와 비밀번호(6자 이상)만 정하면 됩니다. 이메일 같은 개인정보는 받지 않으며, 1년 동안 접속하지 않으면 회원 정보는 자동으로 삭제됩니다.
+3. `KoForever.exe`를 실행합니다. 처음 켜면 로그인 창이 나옵니다. [가입]에서 아이디(영문·숫자 4~20자)와 비밀번호(6자 이상)만 정하면 됩니다. 이메일 같은 개인정보는 받지 않으며, 30일 동안 접속하지 않으면 자동으로 탈퇴 처리됩니다.
 4. 이어서 "처음 설정" 창이 와우 폴더 확인, 모두 한글로, 자동 다시 적용 켜기를 차례로 안내합니다.
 
 직접 받는 것은 처음 한 번뿐입니다. 그 뒤로는 앱이 스스로 업데이트합니다.
@@ -60,7 +57,7 @@ CurseForge 등으로 애드온이 업데이트되면 한글 패치가 풀립니�
 
 ### 게시판과 계정
 
-> **1년(365일) 동안 KoForever에 한 번도 접속하지 않으면 회원 정보(아이디·접속 기록)와 로그인 계정은 자동으로 삭제됩니다.**
+> **30일 동안 KoForever에 한 번도 접속하지 않으면 회원 정보(아이디·접속 기록)와 로그인 계정은 자동으로 삭제됩니다.**
 
 [게시판]에서 번역·개선·애드온 추가를 요청할 수 있습니다. 비밀번호 바꾸기와 탈퇴는 게시판의 [아이디 · 내 계정]에서 바로 할 수 있습니다.
 비밀번호를 잊었으면 새 아이디로 가입해도 앱은 똑같이 쓸 수 있고, 예전 아이디가 꼭 필요하면 카카오톡 오픈프로필로 알려 주세요.
@@ -81,6 +78,6 @@ v4.16 이하를 쓰고 있다면 바로 업데이트 기능이 없으니, 위 "�
 - 블리자드와 애드온 제작자들과는 관계없는 비공식 패치입니다.
 - 회사 서명이 없는 개인 제작 앱이라 처음 실행할 때 "Windows의 PC 보호" 파란 창이 뜰 수 있습니다. [추가 정보] → [실행]을 누르세요.
 - 무료 배포 전용이며 판매를 금지합니다. RestedXP 가이드 번역은 원작 라이선스(CC BY-NC-SA 4.0)를 따르고, 게임 속 한국어 이름의 저작권은 Blizzard Entertainment에 있습니다.
-- 프로그램 유지·개발을 돕고 싶은 분은 앱 [도움말] 맨 아래 [후원] 칸(카카오톡 오픈프로필)으로 후원할 수 있습니다. 후원은 자율이며 기능 차이는 없습니다.
+- 프로그램 유지·개발을 돕고 싶은 분은 앱 [도움말] 맨 아래 [후원] 칸(카카오톡 오픈프로필)으로 후원할 수 있습니다. 후원은 자율이고, 한글 패치와 번역은 후원과 상관없이 모두 똑같이 받습니다.
 
 제작: 퍽스
